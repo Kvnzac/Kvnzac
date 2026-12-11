@@ -25,7 +25,7 @@ and risk management.
 
 *Trading · Structuring · Financial Engineering*
 
-### Trading Desk Dashboard
+### [Trading Desk Dashboard](https://github.com/Kvnzac/trading-desk-dashboard)
 Trading performance monitoring, P&L analysis
 and benchmark comparison.
 
