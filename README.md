@@ -19,17 +19,19 @@ trading strategy applied to Apple (AAPL) stock.
 
 *Quantitative Research · Systematic Trading*
 
-### FX & Structured Products Desk
+### [FX & Structured Products Desk](https://github.com/Kvnzac/fx-structured-products-desk)
+
 Interactive FX market analytics, derivatives pricing
 and risk management.
 
 *Trading · Structuring · Financial Engineering*
 
 ### [Trading Desk Dashboard](https://github.com/Kvnzac/trading-desk-dashboard)
+
 Trading performance monitoring, P&L analysis
 and benchmark comparison.
 
-*Trading Analytics*
+*Financial Analytics · Performance Monitoring · Risk Management*
 
 ## Technical Toolkit
 
