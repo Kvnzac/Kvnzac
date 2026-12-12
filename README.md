@@ -13,12 +13,6 @@ through applied research and financial modeling.
 
 ## Selected Projects
 
-### AAPL Mean Reversion Strategy
-Quantitative research and backtesting of a mean reversion
-trading strategy applied to Apple (AAPL) stock.
-
-*Quantitative Research · Systematic Trading*
-
 ### [FX & Structured Products Desk](https://github.com/Kvnzac/fx-structured-products-desk)
 
 Interactive FX market analytics, derivatives pricing
@@ -26,12 +20,31 @@ and risk management.
 
 *Trading · Structuring · Financial Engineering*
 
+*In development*
+
 ### [Trading Desk Dashboard](https://github.com/Kvnzac/trading-desk-dashboard)
 
 Trading performance monitoring, P&L analysis
 and benchmark comparison.
 
 *Financial Analytics · Performance Monitoring · Risk Management*
+
+### FX Carry Strategy
+
+Quantitative research and backtesting of a G10 FX carry
+strategy using spot and forward exchange rates, including
+transaction cost analysis and walk-forward validation.
+
+*Foreign Exchange · Quantitative Research · Systematic Trading*
+
+*In development*
+
+### AAPL Mean Reversion Strategy
+
+Quantitative research and backtesting of a mean reversion
+trading strategy applied to Apple (AAPL) stock.
+
+*Quantitative Research · Systematic Trading*
 
 ## Technical Toolkit
 
