@@ -11,7 +11,8 @@ in financial markets, quantitative research and derivatives.
 Exploring the intersection of finance, mathematics and programming
 through applied research and financial modeling.
 
-(Also building websites for local businesses in my spare time, haha.)
+(Also building [websites](https://corbeilleducentrepontaultcombault.netlify.app)
+for independent local businesses in my spare time, haha.)
 
 ## Selected Projects
 
