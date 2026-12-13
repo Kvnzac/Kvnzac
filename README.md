@@ -11,6 +11,8 @@ in financial markets, quantitative research and derivatives.
 Exploring the intersection of finance, mathematics and programming
 through applied research and financial modeling.
 
+(Also building websites for local businesses in my spare time, haha.)
+
 ## Selected Projects
 
 ### [FX & Structured Products Desk](https://github.com/Kvnzac/fx-structured-products-desk)
